@@ -1,0 +1,23 @@
+.book {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.bookNumber {
+  font-weight: bold;
+}
+
+.bookContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.bookTitle {
+  margin: 0;
+}
+
+.bookAuthor {
+  margin: 0;
+  color: gray;
+}

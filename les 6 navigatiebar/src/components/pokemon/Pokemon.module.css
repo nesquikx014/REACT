@@ -1,0 +1,23 @@
+.pokemon {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 300px;
+  text-align: center;
+  font-family: sans-serif;
+  background-color: #f8f8f8;
+  margin: 1.2rem;
+
+
+}
+
+.name {
+  text-transform: capitalize;
+}
+
+.types {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 8px 0;
+}

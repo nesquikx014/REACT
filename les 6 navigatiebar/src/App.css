@@ -1,0 +1,9 @@
+main {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f8f8f8;
+}
